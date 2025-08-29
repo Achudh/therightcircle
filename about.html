@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | The Right Circle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fade-up {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up { opacity: 0; }
+    .fade-up.show { animation: fade-up 0.8s ease-out forwards; }
+    nav a.active { color: #4f46e5; font-weight: 600; }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900 scroll-smooth">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 bg-white border-b shadow-sm z-40">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <!-- Logo Mark -->
+        <div class="relative w-8 h-8 grid place-items-center animate-pulse">
+          <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-indigo-500 to-fuchsia-500 blur-sm opacity-80"></div>
+          <div class="relative rounded-full bg-neutral-900 border border-white/20 w-8 h-8 grid place-items-center">
+            <div class="w-3 h-3 rounded-full bg-white"></div>
+          </div>
+        </div>
+        <a href="./index.html" class="text-xl font-bold tracking-tight">The Right Circle</a>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="./about.html" class="active">About</a>
+        <a href="./membership.html">Membership</a>
+        <a href="./events.html">Events</a>
+        <a href="./chapters.html">Chapters</a>
+        <a href="./success.html">Success Stories</a>
+        <a href="./resources.html">Resources</a>
+        <a href="./contact.html" class="px-3 py-1 rounded bg-neutral-900 text-white">Request Invitation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 text-white text-center py-24 fade-up">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-5xl font-extrabold">About The Right Circle</h1>
+      <p class="mt-4 text-lg">
+        A private ecosystem where leaders, founders, and investors align to build the future together.
+      </p>
+    </div>
+  </section>
+
+  <!-- Origin Story -->
+  <section class="max-w-5xl mx-auto px-6 py-20 fade-up text-center">
+    <h2 class="text-3xl font-bold">Our Story</h2>
+    <p class="mt-6 text-neutral-700">
+      The Right Circle was born from a simple belief: the world’s most valuable outcomes come from 
+      trusted, intentional connections. Too often, leaders are surrounded by noise — introductions that 
+      don’t align, conversations without impact. We set out to change that.
+    </p>
+    <p class="mt-4 text-neutral-700">
+      Today, The Right Circle is more than a network. It is a curated environment where ambition 
+      meets access — where conversations lead to partnerships, capital, and influence.
+    </p>
+  </section>
+
+  <!-- Mission, Vision, Values -->
+  <section class="bg-neutral-100 py-20 fade-up">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold">Mission, Vision & Values</h2>
+      <div class="grid md:grid-cols-3 gap-10 mt-12">
+        <div class="bg-white p-6 rounded-lg shadow fade-up">
+          <h3 class="text-xl font-semibold">Our Mission</h3>
+          <p class="mt-4 text-neutral-600">
+            To create a trusted space where leaders unlock growth through curated connections, 
+            measurable outcomes, and shared ambition.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow fade-up">
+          <h3 class="text-xl font-semibold">Our Vision</h3>
+          <p class="mt-4 text-neutral-600">
+            To be the most respected leadership ecosystem across markets — where every interaction 
+            accelerates progress and shapes the industries of tomorrow.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow fade-up">
+          <h3 class="text-xl font-semibold">Our Values</h3>
+          <p class="mt-4 text-neutral-600">
+            Trust. Integrity. Impact. Every member is chosen with these principles in mind, 
+            ensuring that The Right Circle remains rare, valuable, and transformative.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section class="max-w-6xl mx-auto px-6 py-20 text-center fade-up">
+    <h2 class="text-3xl font-bold">Our Leadership</h2>
+    <p class="mt-6 text-neutral-700 max-w-3xl mx-auto">
+      Guided by seasoned entrepreneurs, investors, and industry leaders, The Right Circle operates 
+      with a commitment to long-term impact. Our leadership ensures that every chapter and initiative 
+      is aligned with the Circle’s mission of curated, outcome-driven growth.
+    </p>
+    <div class="grid md:grid-cols-3 gap-8 mt-12">
+      <div class="bg-white rounded-lg shadow p-6 fade-up">
+        <div class="w-24 h-24 mx-auto rounded-full bg-neutral-200"></div>
+        <h3 class="mt-4 font-semibold text-lg">Founder / Chair</h3>
+        <p class="text-neutral-600 text-sm">Visionary leader shaping the Circle’s global strategy.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 fade-up">
+        <div class="w-24 h-24 mx-auto rounded-full bg-neutral-200"></div>
+        <h3 class="mt-4 font-semibold text-lg">Advisory Board</h3>
+        <p class="text-neutral-600 text-sm">Investors, entrepreneurs, and executives guiding growth.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 fade-up">
+        <div class="w-24 h-24 mx-auto rounded-full bg-neutral-200"></div>
+        <h3 class="mt-4 font-semibold text-lg">Chapter Leaders</h3>
+        <p class="text-neutral-600 text-sm">Trusted operators driving the Circle’s impact locally.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 text-white text-center py-20 fade-up">
+    <h2 class="text-3xl font-bold">Step Into The Circle</h2>
+    <p class="mt-4 text-lg max-w-2xl mx-auto">
+      Membership is by invitation only. Apply today and connect with leaders who are building 
+      the future of industries across markets.
+    </p>
+    <a href="./membership.html" class="mt-8 inline-block px-6 py-3 rounded-lg bg-white text-neutral-900 font-semibold hover:scale-105 transition">
+      Request Your Invitation
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-neutral-900 text-neutral-300 py-10 mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid gap-6 md:grid-cols-3">
+      <div class="flex items-center gap-2">
+        <div class="relative w-8 h-8 grid place-items-center animate-pulse">
+          <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-indigo-500 to-fuchsia-500 blur-sm opacity-80"></div>
+          <div class="relative rounded-full bg-neutral-900 border border-white/20 w-8 h-8 grid place-items-center">
+            <div class="w-3 h-3 rounded-full bg-white"></div>
+          </div>
+        </div>
+        <h3 class="text-white font-semibold">The Right Circle</h3>
+      </div>
+      <div>
+        <p class="font-semibold text-white">Quick Links</p>
+        <ul class="mt-2 space-y-1 text-sm">
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./membership.html">Membership</a></li>
+          <li><a href="./events.html">Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white">Contact</p>
+        <p class="mt-2 text-sm">hello@therightcircle.com</p>
+        <p class="mt-1 text-xs text-neutral-400">© <script>document.write(new Date().getFullYear())</script> The Right Circle</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-triggered animations -->
+  <script>
+    const elements = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    elements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
